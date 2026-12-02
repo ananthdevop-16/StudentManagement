@@ -14,4 +14,8 @@ public class Student {
             id + " | " + name + " | " + department
         );
     }
+    public int getId() {
+        return id;
+    }
+        
 }

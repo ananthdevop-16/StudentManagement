@@ -15,4 +15,17 @@ public class StudentManager {
             student.display();
         }
     }
+
+    public void searchStudentById(int id) {
+
+        for (Student student : students) {
+
+            if (student.getId() == id) {
+                student.display();
+                return;
+            }
+        }
+
+        System.out.println("Student not found!");
+    }
 }
